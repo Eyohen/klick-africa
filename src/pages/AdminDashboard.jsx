@@ -1714,7 +1714,7 @@ export default function AdminDashboard() {
             </button>
             <div className="flex items-center space-x-2">
               <div className="bg-[#FF2E51] text-white px-3 py-2 rounded-lg font-bold text-xl">
-                HOPG
+                Klick Africa
               </div>
               <span className="text-sm text-gray-600 font-medium">Admin</span>
             </div>

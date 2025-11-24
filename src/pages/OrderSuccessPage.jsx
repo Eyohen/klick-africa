@@ -71,10 +71,10 @@ export default function OrderSuccess() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-2">
               <div className="bg-[#FF2E51] text-white px-3 py-2 rounded-lg font-bold text-xl">
-               HOPG 
+               Klick Africa
               </div>
               <div className="hidden sm:block">
-                <span className="text-gray-600 text-sm">Home of Proteins</span>
+                <span className="text-gray-600 text-sm">For Moms, By Moms</span>
               </div>
             </div>
             

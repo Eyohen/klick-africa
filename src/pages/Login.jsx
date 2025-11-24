@@ -77,14 +77,14 @@ export default function Login() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-2">
-              <div 
+              <div
                 onClick={() => window.location.href = '/'}
                 className="bg-[#FF2E51] text-white px-3 py-2 rounded-lg font-bold text-xl cursor-pointer"
               >
-                HOPG
+                Klick Africa
               </div>
               <div className="hidden sm:block">
-                <span className="text-gray-600 text-sm">Home of Protein Goodies</span>
+                <span className="text-gray-600 text-sm">For Moms, By Moms</span>
               </div>
             </div>
             <div className="flex items-center space-x-4">
@@ -105,7 +105,7 @@ export default function Login() {
           {/* Header */}
           <div className="text-center">
             <div className="bg-[#FF2E51] text-white px-4 py-3 rounded-lg font-bold text-2xl inline-block mb-4">
-              HOPG
+              Klick Africa
             </div>
             <h2 className="text-3xl font-bold text-gray-900 mb-2">
               Welcome Back

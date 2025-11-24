@@ -110,7 +110,7 @@ export default function Register() {
               Registration Successful!
             </h2>
             <p className="text-gray-600 mb-6">
-              Welcome to HOPG! You'll be redirected to the homepage shortly.
+              Welcome to Klick Africa! You'll be redirected to the homepage shortly.
             </p>
             <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-[#FF2E51] mx-auto"></div>
           </div>
@@ -127,10 +127,10 @@ export default function Register() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-2">
               <div className="bg-[#FF2E51] text-white px-3 py-2 rounded-lg font-bold text-xl">
-                HOPG
+                Klick Africa
               </div>
               <div className="hidden sm:block">
-                <span className="text-gray-600 text-sm">Home of Protein Goodies</span>
+                <span className="text-gray-600 text-sm">For Moms, By Moms</span>
               </div>
             </div>
             <div className="flex items-center space-x-4">
@@ -148,13 +148,13 @@ export default function Register() {
           {/* Header */}
           <div className="text-center">
             <div className="bg-[#FF2E51] text-white px-4 py-3 rounded-lg font-bold text-2xl inline-block mb-4">
-              HOPG
+              Klick Africa
             </div>
             <h2 className="text-3xl font-bold text-gray-900 mb-2">
               Create Account
             </h2>
             <p className="text-gray-600">
-              Join thousands of athletes who trust HOPG
+              Join thousands of moms who trust Klick Africa
             </p>
           </div>
 
