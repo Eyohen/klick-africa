@@ -10,7 +10,7 @@ export default function AdminLogin() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
-  const URL = 'http://localhost:5000';
+  const URL = import.meta.env.VITE_URL;
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -71,7 +71,7 @@ export default function AdminLogin() {
                 onClick={() => window.location.href = '/'}
                 className="bg-[#FF2E51] text-white px-3 py-2 rounded-lg font-bold text-xl cursor-pointer"
               >
-                HOPG
+                Klick Africa
               </div>
               <div className="hidden sm:block">
                 <span className="text-gray-600 text-sm">Admin Portal</span>
